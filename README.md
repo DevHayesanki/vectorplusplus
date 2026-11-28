@@ -1,5 +1,7 @@
 # Vector app for wire-pod
 
+# You are likely looking for VectorTechnologiesDBA/vector-plus-plus (https://vectortech.dev/vector-plus-plus)
+
 `VECTOR-wirepod.apk` is the original Anki Vector Android app (1.5.0), patched to work with a
 [wire-pod](https://github.com/kercre123/wire-pod) server instead of Anki's cloud, which no longer exists.
 
